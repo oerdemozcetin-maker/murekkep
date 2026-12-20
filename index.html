@@ -300,7 +300,7 @@ var $$=function(s,r){return Array.prototype.slice.call((r||document).querySelect
 var esc=function(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})};
 var state=JSON.parse($('#state').textContent);
 /* ===== SUPABASE AYARI: Project URL ve anon (publishable) anahtarı buraya yazın ===== */
-var SB_URL='https://aacdfrnnyluxtidnljvw.supabase.co/rest/v1/',SB_KEY='sb_publishable_0rQrOZTa36w7pzv6oRx13Q_lG9WdXoc';
+var SB_URL='https://aacdfrnnyluxtidnljvw.supabase.co',SB_KEY='sb_publishable_0rQrOZTa36w7pzv6oRx13Q_lG9WdXoc';
 var sb=null,removed=[];
 try{if(SB_URL&&SB_KEY&&window.supabase)sb=window.supabase.createClient(SB_URL,SB_KEY)}catch(e){}
 
